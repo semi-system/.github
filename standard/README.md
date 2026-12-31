@@ -38,7 +38,7 @@ Add a file of the same name to the repository. It **replaces** the shared one co
 |---|---|
 | `CONTRIBUTING.md` | Build steps or rules that do not fit in the README |
 | `SECURITY.md` | What counts as a vulnerability, or known limits, that are special to the project |
-| `CODE_OF_CONDUCT.md` | Extra rules, for example about private data the project handles |
+| `CODE_OF_CONDUCT.md` | Extra rules, for example about private data the project handles. Link to the shared one and list only what you add |
 | `.github/ISSUE_TEMPLATE/` | Extra questions, such as the affected component |
 | `.github/pull_request_template.md` | Extra checks before merging |
 
